@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BobAI - Universal Interface</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-thumb { background: #4b5563; border-radius: 10px; }
+        .chat-container { height: calc(100vh - 160px); }
+        pre { background: #1f2937; padding: 1rem; border-radius: 0.5rem; color: #f3f4f6; overflow-x: auto; margin: 0.5rem 0; }
+        code { font-family: 'Courier New', Courier, monospace; }
+    </style>
+</head>
+<body class="bg-[#212121] text-gray-100 font-sans overflow-hidden">
+
+    <div class="flex h-screen w-full">
+        <aside id="sidebar" class="w-64 bg-[#171717] flex-shrink-0 flex flex-col border-r border-white/10 transition-all duration-300">
+            <div class="p-4 flex items-center justify-between">
+                <button onclick="createNewChat()" class="flex items-center gap-3 w-full p-3 rounded-lg border border-white/20 hover:bg-white/5 transition-colors">
+                    <i class="fa-solid fa-plus"></i>
+                    <span class="text-sm font-medi
